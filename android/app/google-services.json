@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976344287686",
+    "project_id": "ashiq-gold",
+    "storage_bucket": "ashiq-gold.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976344287686:android:ca1275ef12a49f44d70ac7",
+        "android_client_info": {
+          "package_name": "com.ashiqgold"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhSvfevbjJhIF0JS0MON9VDG9dVVa4bW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+{
+  "sentryUrl": "NA",
+  "apiUrl": "https://binaryx1-api.binarylifestylellc.com/api/",
+  "baseUrl": "https://binaryx1-api.binarylifestylellc.com/",
+  "token": "DBKrHS6Pj9hq12w6EnYQNGVv7QqbxzZh7GYC",
+  "sseUrl": "https://binaryx1-api.binarylifestylellc.com/get-data"
+}

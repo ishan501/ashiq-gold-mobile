@@ -1,0 +1,23 @@
+diff --git a/fonts.gradle b/fonts.gradle
+index 5485fac86e8d5c520e825c0bf0bf95fdb4a8f7d6..4aa56839c7394f38f4c3596f5ae4faee1c9bd3ae 100644
+--- a/fonts.gradle
++++ b/fonts.gradle
+@@ -24,9 +24,13 @@ afterEvaluate {
+         }
+     }
+ 
+-    android.applicationVariants.all { def variant ->
+-        def targetName = variant.name.capitalize()
+-        def generateAssetsTask = tasks.findByName("generate${targetName}Assets")
+-        generateAssetsTask.dependsOn(fontCopyTask)
+-    }
++android.applicationVariants.all { def variant ->
++def targetName = variant.name.capitalize()
++def lintVitalAnalyzeTask = tasks.findByName("lintVitalAnalyze${targetName}")
++if (lintVitalAnalyzeTask) {
++lintVitalAnalyzeTask.dependsOn(fontCopyTask)
++}
++def generateAssetsTask = tasks.findByName("generate${targetName}Assets")
++generateAssetsTask.dependsOn(fontCopyTask)
++}
+ }

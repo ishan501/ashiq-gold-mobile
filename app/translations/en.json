@@ -1,0 +1,79 @@
+{
+  "apiError": {
+    "clientError": "Client can not provided proper data.",
+    "serverError": "Server side error.",
+    "timeoutError": "Server didn't respond in time.",
+    "connectionError": "Server not available, bad dns.",
+    "networkError": "No internet connection, Please try again after sometime.",
+    "cancelError": "Request has been cancelled. Only possible if `cancelToken` is provided in config, see axios `Cancellation`.",
+    "somethingWentWrong": "Something went wrong. Try again!",
+    "unexpectedError": "An unexpected error occurred.",
+    "cancelSagaError": "Request has been cancelled"
+  },
+  "yupError": {
+    "requireEmailError": "Please enter email address",
+    "invalidEmailError": "Please enter valid email address",
+    "requiredUsername": "Please enter user name",
+    "invalidUsername": "User name should not contain special characters",
+    "requirePasswordError": "Please enter password",
+    "lengthPasswordError": "Must be 6 characters or more",
+    "confirmPasswordError": "Password doesn't match",
+    "requireFieldError": "Please fill in this field",
+    "max20Characters": "Maximum 20 characters are allowed"
+  },
+  "error": {
+    "linkingError": "Can not open url"
+  },
+  "tabs": {
+    "home": "Home",
+    "liveRates": "Live Rates",
+    "contactUs": "Contact Us",
+    "products": "Products",
+    "notifications": "Notifications",
+    "news": "News",
+    "more": "More",
+    "rateAlert": "Rate Alert"
+  },
+  "permissions": {
+    "ok": "Ok",
+    "cancel": "Cancel",
+    "permissionRequestTitle": "Permission requires!",
+    "openSetting": "Open Settings"
+  },
+  "contactUs": {
+    "meetAtWorkplace": "Meet us at workplace",
+    "dropinAnytime": "Dropin anytime",
+    "contactWithUs": "Contact with us",
+    "hereToHelp": "Here to help you 24/7.",
+    "whereToFindUs": "Where you can find us.",
+    "meetUs": "Come meet us even if you are away.",
+    "mailUsOn": "Mail us on",
+    "sendUsWhatsappMessage": "Send us message on whatsapp",
+    "giveUsCall": "Give us call on",
+    "letUsKnowEmotions": "Let us know your emotions"
+  },
+  "products": {
+    "purity": "Purity",
+    "shape": "Shape",
+    "netWeight": "Weight",
+    "noDataFound": "No Data Found"
+  },
+  "liveRates": {
+    "sell": "Sell",
+    "buy": "Buy",
+    "high": "High",
+    "low": "Low",
+    "bid": "Bid",
+    "ask": "Ask"
+  },
+  "app": {
+    "forceUpdate": "Please update",
+    "update": "Update",
+    "updateToLatestVersion": "You will have to update your app to the latest version and relaunch app to continue using."
+  },
+  "menu": {
+    "about": "About Us",
+    "poweredBy": "Powered By",
+    "bankDetails": "Bank Details"
+  }
+}
